@@ -1,106 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dongyuan Zhai</title>
-  <meta name="description" content="Dongyuan Zhai, Computer Science student at HKUST.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #faf6ef;
-      --card: #fffdf8;
-      --text: #2d2a26;
-      --muted: #6b655c;
-      --border: #e8e1d4;
-      --link: #0969da;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #1c1a17;
-        --card: #24211d;
-        --text: #ece6da;
-        --muted: #a39b8e;
-        --border: #3a352e;
-        --link: #58a6ff;
-      }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", -apple-system, sans-serif; font-size: 17px; line-height: 1.7; }
-    main { max-width: 680px; margin: 0 auto; padding: 88px 24px 64px; }
-    h1, h2 { font-family: "Newsreader", Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
-    h1 { font-size: 2.6rem; line-height: 1.1; margin: 0; }
-    h2 { font-size: 1.5rem; margin: 56px 0 16px; }
-    a { color: var(--link); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .hero { display: flex; align-items: center; gap: 24px; }
-    .avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center 30%; box-shadow: 0 0 0 1px var(--border); flex-shrink: 0; }
-    .sub { color: var(--muted); margin: 6px 0 0; }
-    .projects { display: grid; gap: 16px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; }
-    .card h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-    .tags { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag { font-size: 0.8rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; }
-    .links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 24px; }
-    footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
-    @media (max-width: 520px) {
-      main { padding-top: 56px; }
-      .hero { flex-direction: column; align-items: flex-start; }
-      h1 { font-size: 2.1rem; }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Dongyuan Zhai · AI applications and retrieval</title>
+  <meta name="description" content="Computer science student at HKUST building AI applications. Explore a Chinese retrieval example, math word problem generation and a sorting visualizer.">
+  <link rel="canonical" href="https://dongyuanzhai.github.io/">
+  <meta property="og:title" content="Dongyuan Zhai · AI applications and retrieval">
+  <meta property="og:description" content="Selected projects in Chinese search, language model evaluation and algorithms.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dongyuanzhai.github.io/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <main>
-    <header class="hero">
-      <img class="avatar" src="avatar.jpg" alt="Photo of Dongyuan Zhai" onerror="this.remove()">
-      <div>
-        <h1>Dongyuan Zhai</h1>
-        <p class="sub">Computer Science @ HKUST</p>
-        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-      </div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10"/></symbol>
+    <symbol id="paper" viewBox="0 0 20 20"><path d="M4 2.5h8l4 4v11H4zM11.5 2.5V7H16M7.5 10h5M7.5 13.5h5"/></symbol>
+  </svg>
+  <div class="page">
+    <header class="mast">
+      <a class="mark" href="#top" aria-label="Dongyuan Zhai, home">dz<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="mailto:dzhai@connect.ust.hk">Email <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
     </header>
 
-    <section>
-      <h2>About</h2>
-      <p>Hi, I'm a second-year CS student at HKUST, where my days are split between debugging C++, proving algorithms correct, and teaching machines to think a little.</p>
-      <p>Outside of code, you'll find me with Mandarin pop in my headphones. I believe good software, like a good song, should feel simple even when it isn't.</p>
-    </section>
-
-    <section>
-      <h2>Projects</h2>
-      <div class="projects">
-        <div class="card">
-          <h3><a href="https://github.com/DongyuanZhai/DongyuanZhai.github.io">This Website</a></h3>
-          <p>My personal homepage, written by hand in HTML and CSS and hosted on GitHub Pages.</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span></div>
+    <main id="main">
+      <section class="intro" aria-labelledby="name">
+        <div class="identity">
+          <p class="eyebrow">Computer Science at HKUST</p>
+          <h1 id="name">Dongyuan Zhai</h1>
         </div>
-        <div class="card">
-          <h3><a href="https://dongyuanzhai.github.io/algo-visualizer">Algorithm Visualizer</a></h3>
-          <p>Step through bubble, selection and insertion sort with live comparison and write counts.</p>
-          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Algorithms</span></div>
+        <img class="portrait" src="avatar.jpg" width="1200" height="1500" alt="Dongyuan Zhai" fetchpriority="high">
+        <p class="lead">I build AI applications and evaluate language models. I’m interested in how a small change in a question can change the sources a model sees.</p>
+        <div class="contacts">
+          <a class="primary" href="resume.pdf" aria-label="View résumé (PDF)"><svg aria-hidden="true"><use href="#paper"/></svg> View résumé</a>
+          <a href="https://github.com/DongyuanZhai">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="https://www.linkedin.com/in/dongyuanzhai/">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <div class="card">
-          <h3><a href="https://github.com/DongyuanZhai/family-guide">Life Guide for My Parents</a></h3>
-          <p>A phone web app that answers everyday life questions for my parents, grounded in an open-source evidence-based guide. Keyword retrieval over 641 entries, DeepSeek for generation, deployed on Cloudflare Pages with weekly auto-sync.</p>
-          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Cloudflare</span><span class="tag">LLM</span><span class="tag">RAG</span></div>
+      </section>
+
+      <section id="work" aria-labelledby="projects">
+        <h2 id="projects">Selected projects</h2>
+        <article id="family-guide" class="feature">
+          <div>
+            <p class="eyebrow">Chinese retrieval · RAG</p>
+            <h3><a href="https://github.com/DongyuanZhai/family-guide">Family Guide</a></h3>
+            <p>I built a mobile app so my parents can ask everyday questions in Chinese and check each answer against the original guide.</p>
+            <p>I used BM25 to rank passages from the book. A Cloudflare Pages Function sends up to 12 matching entries to DeepSeek and streams the response back. A weekly GitHub Actions job refreshes the book.</p>
+            <div class="links">
+              <a href="https://github.com/DongyuanZhai/family-guide">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md">Retrieval results <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+
+          <div class="example" id="retrieval">
+            <h4>What changes with one word?</h4>
+            <p class="hint">Choose a term to see where the same book entry ranks.</p>
+            <fieldset>
+              <legend class="visually-hidden">Term used in the question</legend>
+              <input class="visually-hidden" type="radio" id="specific" name="term" checked>
+              <label for="specific">Project duration</label>
+              <input class="visually-hidden" type="radio" id="broad" name="term">
+              <label for="broad">Time</label>
+              <div class="result" aria-live="polite" aria-atomic="true">
+                <p class="query" lang="zh-Hans">我每回都跟老板说三天能做完，结果一周还交不了，下次怎么报<mark><span class="specific">工期</span><span class="broad">时间</span></mark>？</p>
+                <p class="translation">I promise three days, but a week later I’m still not done. What <strong><span class="specific">project duration</span><span class="broad">time</span></strong> should I give next time?</p>
+                <div class="outcome">
+                  <div class="fact">
+                    <span>Entries with this term</span>
+                    <b><span class="specific">2</span><span class="broad">279</span> <small>of 785</small></b>
+                  </div>
+                  <div class="fact">
+                    <span>Target entry</span>
+                    <b class="specific">Ranked first</b><b class="broad">Outside top 12</b>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+            <p class="footnote">Recorded BM25 results · Dec 2026<br>Target entry 4-4 covers estimates based on past projects.</p>
+          </div>
+        </article>
+
+        <div class="more">
+          <article id="math">
+            <p class="eyebrow">Python · Model evaluation</p>
+            <h3>Math word problem generation</h3>
+            <p>How well can different language models write grade-school math problems? I generated GSM8K-style questions with four models. Two ran locally (Qwen3-8B and DeepSeek-R1-Distill-Llama-8B) and two through the OpenAI and Anthropic APIs.</p>
+            <p>I plotted generation accuracy in Python with Matplotlib.</p>
+            <p class="context">NLP project · Georgia Tech · Summer 2026</p>
+          </article>
+          <article id="algorithms">
+            <p class="eyebrow">JavaScript · Algorithms</p>
+            <h3><a href="https://dongyuanzhai.github.io/algo-visualizer/">Algorithm Visualizer</a></h3>
+            <p>Why can two sorts make the same number of comparisons but write to the array a different number of times? Run bubble, selection and insertion sort on the same array, one step at a time.</p>
+            <p>I separated the sorting logic from playback so you can pause, step back and inspect a swap.</p>
+            <div class="links">
+              <a href="https://dongyuanzhai.github.io/algo-visualizer/">Try the demo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://github.com/DongyuanZhai/algo-visualizer">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section>
-      <h2>Links</h2>
-      <ul class="links">
-        <li><a href="https://github.com/DongyuanZhai">GitHub</a></li>
-        <li><a href="mailto:dzhai@connect.ust.hk">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/dongyuanzhai/">LinkedIn</a></li>
-      </ul>
-    </section>
-
-    <footer>© 2026 Dongyuan Zhai</footer>
-  </main>
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <div>
+          <p>I'm studying computer science at the Hong Kong University of Science and Technology. I spent summer 2026 as a visiting undergraduate at Columbia University.</p>
+          <p>I'm interested in AI application engineering internships, especially work on retrieval and model evaluation. Outside of code, I usually have Mandarin pop in my headphones.</p>
+          <a href="mailto:dzhai@connect.ust.hk">dzhai@connect.ust.hk <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 Dongyuan Zhai</span>
+      <a href="https://github.com/DongyuanZhai/DongyuanZhai.github.io">Site source <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </footer>
+  </div>
 </body>
 </html>
