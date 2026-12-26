@@ -4,14 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Dongyuan Zhai · AI applications and retrieval</title>
-  <meta name="description" content="Computer science student at HKUST building AI applications. Explore a Chinese retrieval example, math word problem generation and a sorting visualizer.">
+  <title>Dongyuan Zhai · AI applications and language model evaluation</title>
+  <meta name="description" content="HKUST computer science student building AI applications. Explore a Chinese RAG app, a study of sentence order in mathematical reasoning and a sorting visualizer.">
   <link rel="canonical" href="https://dongyuanzhai.github.io/">
-  <meta property="og:title" content="Dongyuan Zhai · AI applications and retrieval">
+  <meta property="og:title" content="Dongyuan Zhai · AI applications and language model evaluation">
   <meta property="og:description" content="Selected projects in Chinese search, language model evaluation and algorithms.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dongyuanzhai.github.io/">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
@@ -33,14 +35,14 @@
     <main id="main">
       <section class="intro" aria-labelledby="name">
         <div class="identity">
-          <p class="eyebrow">Computer Science at HKUST</p>
+          <p class="eyebrow">Computer Science @ HKUST</p>
           <h1 id="name">Dongyuan Zhai</h1>
         </div>
         <picture class="portrait">
           <source type="image/webp" srcset="avatar-224.webp 224w, avatar-448.webp 448w" sizes="(max-width: 740px) 17vw, (max-width: 1083px) 18vw, 195px">
           <img src="avatar.jpg" width="1200" height="1500" alt="Dongyuan Zhai" fetchpriority="high">
         </picture>
-        <p class="lead">I build AI applications and evaluate language models. Right now I’m exploring how the words we choose affect which sources a model sees.</p>
+        <p class="lead">I build AI applications and evaluate language models. I’m interested in how a single word can change search results, or how the order of sentences can change a model’s answer.</p>
         <div class="contacts">
           <a class="primary" href="resume.pdf" aria-label="View résumé (PDF)"><svg aria-hidden="true"><use href="#paper"/></svg> View résumé</a>
           <a href="https://github.com/DongyuanZhai">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -55,7 +57,8 @@
             <p class="eyebrow">Chinese retrieval · RAG</p>
             <h3><a href="https://github.com/DongyuanZhai/family-guide">Family Guide</a></h3>
             <p>I built a mobile app so my parents can ask everyday questions in Chinese and check each answer against the original guide.</p>
-            <p>I used BM25 to rank passages from the book. A Cloudflare Pages Function sends up to 12 matching entries to DeepSeek and streams the response back. A weekly GitHub Actions job refreshes the book.</p>
+            <p>I used BM25 to rank passages from the book. A Cloudflare Pages Function sends up to 12 matches to DeepSeek and streams the answer back to the phone.</p>
+            <p>I tested ten pairs of synthetic questions. The target entry appeared in the top three for all ten direct questions and four conversational rewrites.</p>
             <div class="links">
               <a href="https://github.com/DongyuanZhai/family-guide">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
               <a href="https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md">Retrieval results <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -87,6 +90,30 @@
               </div>
             </fieldset>
             <p class="footnote">Recorded BM25 results · Dec 2026<br>Target entry 4-4 covers estimates based on past projects.</p>
+          </div>
+        </article>
+
+        <article id="reasoning" class="feature">
+          <div>
+            <p class="eyebrow">LLM evaluation · Python · vLLM</p>
+            <h3>Does sentence order affect math reasoning?</h3>
+            <p>I wrote a dynamic programming algorithm that brings related facts closer together in a math problem. It keeps each sentence intact and preserves the order required by the math.</p>
+            <p>I used Python and vLLM on NVIDIA H200 GPUs to test four ways of presenting the same problems to Qwen, Granite and Gemma.</p>
+            <p class="context">NLP project · Georgia Tech · Fall 2026</p>
+          </div>
+          <div class="example results">
+            <h4 id="accuracy">Accuracy on 198 matched problems</h4>
+            <p class="hint">I compared accuracy before and after reordering the sentences in the same GSM-Infinite problems.</p>
+            <table aria-labelledby="accuracy">
+              <thead>
+                <tr><th scope="col">Model</th><th scope="col">Before</th><th scope="col">After</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Qwen3.5-9B</th><td>47.0%</td><td>71.7%</td></tr>
+                <tr><th scope="row">Granite 4.2-8B</th><td>29.8%</td><td>75.3%</td></tr>
+              </tbody>
+            </table>
+            <p class="footnote">With the wording unchanged, accuracy rose by 24.7 percentage points for Qwen and 45.5 for Granite on this set.</p>
           </div>
         </article>
 
