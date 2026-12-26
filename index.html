@@ -36,8 +36,11 @@
           <p class="eyebrow">Computer Science at HKUST</p>
           <h1 id="name">Dongyuan Zhai</h1>
         </div>
-        <img class="portrait" src="avatar.jpg" width="1200" height="1500" alt="Dongyuan Zhai" fetchpriority="high">
-        <p class="lead">I build AI applications and evaluate language models. I’m interested in how a small change in a question can change the sources a model sees.</p>
+        <picture class="portrait">
+          <source type="image/webp" srcset="avatar-224.webp 224w, avatar-448.webp 448w" sizes="(max-width: 740px) 17vw, (max-width: 1083px) 18vw, 195px">
+          <img src="avatar.jpg" width="1200" height="1500" alt="Dongyuan Zhai" fetchpriority="high">
+        </picture>
+        <p class="lead">I build AI applications and evaluate language models. Right now I’m exploring how the words we choose affect which sources a model sees.</p>
         <div class="contacts">
           <a class="primary" href="resume.pdf" aria-label="View résumé (PDF)"><svg aria-hidden="true"><use href="#paper"/></svg> View résumé</a>
           <a href="https://github.com/DongyuanZhai">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
