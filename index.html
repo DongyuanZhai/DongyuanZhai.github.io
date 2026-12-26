@@ -42,7 +42,7 @@
           <source type="image/webp" srcset="avatar-224.webp 224w, avatar-448.webp 448w" sizes="(max-width: 740px) 17vw, (max-width: 1083px) 18vw, 195px">
           <img src="avatar.jpg" width="1200" height="1500" alt="Dongyuan Zhai" fetchpriority="high">
         </picture>
-        <p class="lead">I build AI applications and evaluate language models. I’m interested in how a single word can change search results, or how the order of sentences can change a model’s answer.</p>
+        <p class="lead">I build AI applications for everyday use and study how language models solve math problems.</p>
         <div class="contacts">
           <a class="primary" href="resume.pdf" aria-label="View résumé (PDF)"><svg aria-hidden="true"><use href="#paper"/></svg> View résumé</a>
           <a href="https://github.com/DongyuanZhai">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -54,42 +54,15 @@
         <h2 id="projects">Selected projects</h2>
         <article id="family-guide" class="feature">
           <div>
-            <p class="eyebrow">Chinese retrieval · RAG</p>
-            <h3><a href="https://github.com/DongyuanZhai/family-guide">Family Guide</a></h3>
-            <p>I built a mobile app so my parents can ask everyday questions in Chinese and check each answer against the original guide.</p>
-            <p>I used BM25 to rank passages from the book. A Cloudflare Pages Function sends up to 12 matches to DeepSeek and streams the answer back to the phone.</p>
-            <p>I tested ten pairs of synthetic questions. The target entry appeared in the top three for all ten direct questions and four conversational rewrites.</p>
-            <div class="links">
-              <a href="https://github.com/DongyuanZhai/family-guide">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-              <a href="https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md">Retrieval results <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            </div>
+            <p class="eyebrow">Chinese Q&amp;A · RAG</p>
+            <h3>Family Guide</h3>
+            <p class="stack">JavaScript · BM25 · DeepSeek · Cloudflare&nbsp;Pages</p>
           </div>
-
-          <div class="example" id="retrieval">
-            <h4>What changes with one word?</h4>
-            <p class="hint">Choose a term to see where the same book entry ranks.</p>
-            <fieldset>
-              <legend class="visually-hidden">Term used in the question</legend>
-              <input class="visually-hidden" type="radio" id="specific" name="term" checked>
-              <label for="specific">Project duration</label>
-              <input class="visually-hidden" type="radio" id="broad" name="term">
-              <label for="broad">Time</label>
-              <div class="result" aria-live="polite" aria-atomic="true">
-                <p class="query" lang="zh-Hans">我每回都跟老板说三天能做完，结果一周还交不了，下次怎么报<mark><span class="specific">工期</span><span class="broad">时间</span></mark>？</p>
-                <p class="translation">I promise three days, but a week later I’m still not done. What <strong><span class="specific">project duration</span><span class="broad">time</span></strong> should I give next time?</p>
-                <div class="outcome">
-                  <div class="fact">
-                    <span>Entries with this term</span>
-                    <b><span class="specific">2</span><span class="broad">279</span> <small>of 785</small></b>
-                  </div>
-                  <div class="fact">
-                    <span>Target entry</span>
-                    <b class="specific">Ranked first</b><b class="broad">Outside top 12</b>
-                  </div>
-                </div>
-              </div>
-            </fieldset>
-            <p class="footnote">Recorded BM25 results · Dec 2026<br>Target entry 4-4 covers estimates based on past projects.</p>
+          <div>
+            <p>I built a mobile web app for my parents. They can ask everyday questions in Chinese, read a short answer and open the original guide to check it.</p>
+            <div class="links">
+              <a href="https://github.com/DongyuanZhai/family-guide">View on GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
           </div>
         </article>
 
@@ -101,7 +74,7 @@
             <p>I used Python and vLLM on NVIDIA H200 GPUs to test four ways of presenting the same problems to Qwen, Granite and Gemma.</p>
             <p class="context">NLP project · Georgia Tech · Fall 2026</p>
           </div>
-          <div class="example results">
+          <div class="results">
             <h4 id="accuracy">Accuracy on 198 matched problems</h4>
             <p class="hint">I compared accuracy before and after reordering the sentences in the same GSM-Infinite problems.</p>
             <table aria-labelledby="accuracy">
@@ -121,15 +94,13 @@
           <article id="math">
             <p class="eyebrow">Python · Model evaluation</p>
             <h3>Math word problem generation</h3>
-            <p>How well can different language models write grade-school math problems? I generated GSM8K-style questions with four models. Two ran locally (Qwen3-8B and DeepSeek-R1-Distill-Llama-8B) and two through the OpenAI and Anthropic APIs.</p>
-            <p>I plotted generation accuracy in Python with Matplotlib.</p>
+            <p>I generated GSM8K-style math problems using the OpenAI and Anthropic APIs and two local models, Qwen3-8B and DeepSeek-R1-Distill-Llama-8B. I compared generation accuracy across the four models using Matplotlib.</p>
             <p class="context">NLP project · Georgia Tech · Summer 2026</p>
           </article>
           <article id="algorithms">
             <p class="eyebrow">JavaScript · Algorithms</p>
             <h3><a href="https://dongyuanzhai.github.io/algo-visualizer/">Algorithm Visualizer</a></h3>
-            <p>Why can two sorts make the same number of comparisons but write to the array a different number of times? Run bubble, selection and insertion sort on the same array, one step at a time.</p>
-            <p>I separated the sorting logic from playback so you can pause, step back and inspect a swap.</p>
+            <p>Run bubble, selection and insertion sort on the same array. Step through each comparison and swap to see why the algorithms write to the array a different number of times.</p>
             <div class="links">
               <a href="https://dongyuanzhai.github.io/algo-visualizer/">Try the demo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
               <a href="https://github.com/DongyuanZhai/algo-visualizer">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>

@@ -4,7 +4,7 @@
 
 My personal site covers Chinese retrieval, language model evaluation and an interactive sorting project. It uses plain HTML and CSS on GitHub Pages.
 
-The [Family Guide example](https://dongyuanzhai.github.io/#retrieval) switches between two recorded BM25 rankings for a single change in wording. The [retrieval notes](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md) include the source snapshot, questions and reproduction steps. This page makes no model calls.
+The [Family Guide overview](https://dongyuanzhai.github.io/#family-guide) links to the [project repository](https://github.com/DongyuanZhai/family-guide). Its [retrieval notes](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md#a-one-word-change) explain how one change in wording affects the BM25 ranking.
 
 The [math reasoning project](https://dongyuanzhai.github.io/#reasoning) compares Qwen and Granite on the same 198 GSM-Infinite problems before and after I reordered the sentences.
 
