@@ -2,9 +2,11 @@
 
 [Visit my portfolio](https://dongyuanzhai.github.io/) · [Résumé](https://dongyuanzhai.github.io/resume.pdf)
 
-My personal site covers Chinese retrieval, language model evaluation and an interactive sorting project. It uses plain HTML and CSS on GitHub Pages.
+My personal site covers Chinese retrieval, a macOS news reader, language model evaluation and an interactive sorting project. It uses plain HTML and CSS on GitHub Pages.
 
 The [Family Guide overview](https://dongyuanzhai.github.io/#family-guide) links to the [project repository](https://github.com/DongyuanZhai/family-guide). Its [retrieval notes](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md#a-one-word-change) explain how one change in wording affects the BM25 ranking.
+
+The [MorningLine overview](https://dongyuanzhai.github.io/#morningline) shows a sample brief from my Mac app. The [screenshot](morningline.png) uses fictional data from the [offline demo](https://github.com/DongyuanZhai/MorningLine#try-the-offline-demo).
 
 The [math reasoning project](https://dongyuanzhai.github.io/#reasoning) compares Qwen and Granite on the same 198 GSM-Infinite problems before and after I reordered the sentences.
 

@@ -113,6 +113,11 @@ nav a { color: var(--ink); padding: 6px 0; }
 .feature h3 { font-size: 1.52rem; }
 .stack { font-size: .9rem; color: var(--muted); }
 #family-guide .links { margin-top: .75rem; }
+#morningline { align-items: center; }
+#morningline .links { gap: 10px 22px; }
+.preview { display: block; min-width: 0; cursor: zoom-in; }
+.preview img { display: block; width: 100%; height: auto; border-radius: 12px; outline: 1px solid var(--line); }
+.preview:hover img { outline-color: var(--accent); }
 .links, .context { margin-top: 1.4rem; }
 .context { font-size: .9rem; color: var(--muted); }
 .results { background: var(--panel); padding: 25px 26px 21px; border-radius: 13px; align-self: start; }
@@ -150,6 +155,7 @@ footer a { color: inherit; }
   .primary { padding: 10px 12px; }
   .feature, .more, .about { display: block; padding: 28px 0 34px; }
   #family-guide > div + div { margin-top: 14px; }
+  .preview { margin-top: 22px; }
   .results { margin-top: 25px; }
   .more article + article { border-top: 1px solid var(--line); padding-top: 28px; margin-top: 32px; }
   .about h2 { margin-bottom: 16px; }
